@@ -2,7 +2,7 @@
 
 A static, no-build prototype for supporting the moment when an AI and a radiologist read a breast screening case differently: helping people decide, keeping responsibility clear, and learning from the disagreement.
 
-Live demo: https://ready-ology.vercel.app
+Live demo: https://ready-ology.wuqihang.com
 
 ## Run locally
 
